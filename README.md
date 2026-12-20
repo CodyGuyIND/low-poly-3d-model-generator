@@ -1,5 +1,13 @@
 # Low-Poly 3D Model Generator
 
+## ▶ Watch the tutorial
+
+
+
+https://github.com/user-attachments/assets/e7c50234-0115-47d9-a8d7-6403844e58f2
+
+
+
 Generate stylized low-poly 3D game asset packs procedurally in Python —
 no Blender needed. Models are built from primitives with UVs, PBR
 textures (base color / roughness / normal / AO), base-centre origin and
